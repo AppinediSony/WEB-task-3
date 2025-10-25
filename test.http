@@ -1,0 +1,28 @@
+### Get all books
+GET http://localhost:3000/books
+Accept: application/json
+
+
+### Add a new book
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "title": "Atomic Habits",
+  "author": "James Clear"
+}
+
+
+### Update a book by ID
+PUT http://localhost:3000/books/1
+Content-Type: application/json
+
+{
+  "title": "The Alchemist - Updated",
+  "author": "Paulo Coelho"
+}
+
+
+### Delete a book by ID
+DELETE http://localhost:3000/books/2
+Accept: application/json
